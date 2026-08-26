@@ -11,10 +11,7 @@ Data and code accompanying:
 ## Contents
 - `measurements.csv` — Ridge breadth measurements, n=200 children,
   Rhodes Greece. Columns: age, sex, SameAVG, Diff1–Diff5.
-- `train_mlp.py` — MLP training and LOO-CV evaluation
-- `ode_model.py` — Logistic ODE model
-- `pde_model.py` — Fisher-KPP PDE model  
-- `mlp_weights.pt` — Trained MLP weights (PyTorch)
+- `ModelEvaluator_AllModels_Colab` — All models and evaltuation
 
 ## License
 Code: MIT License  
